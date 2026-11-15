@@ -74,15 +74,15 @@ function ProjectCard({ project, index }) {
       <article
         className={
           featured
-            ? "flex h-full flex-col border border-hairline bg-surface sm:flex-row"
-            : "flex h-full flex-col border border-hairline bg-surface"
+            ? "group flex h-full flex-col overflow-hidden border border-hairline bg-surface transition-[border-color,box-shadow,transform] duration-200 ease-[cubic-bezier(0.16,1,0.3,1)] hover:border-hairline-strong hover:shadow-[0_4px_24px_rgba(0,0,0,0.35)] sm:flex-row"
+            : "group flex h-full flex-col overflow-hidden border border-hairline bg-surface transition-[border-color,box-shadow,transform] duration-200 ease-[cubic-bezier(0.16,1,0.3,1)] hover:border-hairline-strong hover:shadow-[0_4px_24px_rgba(0,0,0,0.35)]"
         }
       >
         <div
           className={
             featured
-              ? "border-b border-hairline sm:w-[52%] sm:shrink-0 sm:border-b-0 sm:border-r"
-              : "border-b border-hairline"
+              ? "overflow-hidden border-b border-hairline sm:w-[52%] sm:shrink-0 sm:border-b-0 sm:border-r"
+              : "overflow-hidden border-b border-hairline"
           }
         >
           <PreviewImage
@@ -92,8 +92,8 @@ function ProjectCard({ project, index }) {
             height={495}
             className={
               project.preview?.isDiagram
-                ? "aspect-[16/9] bg-paper object-contain p-4"
-                : "aspect-[16/9]"
+                ? "aspect-[16/9] bg-paper object-contain p-4 transition-transform duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.02]"
+                : "aspect-[16/9] transition-transform duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.03]"
             }
           />
         </div>
@@ -107,7 +107,7 @@ export default function Projects() {
   return (
     <Section id="projects" className="border-b border-hairline">
       <SectionHead
-        index="01 /"
+        index="03 /"
         eyebrow="Selected work"
         title="Projects built to be used — and read."
         description="Each card links to a case study with the problem it solves, the implementation, my role, and the repository."

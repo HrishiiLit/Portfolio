@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import Image from "next/image";
+
 
 export default function PreviewImage({
   src,
@@ -28,14 +28,15 @@ export default function PreviewImage({
   }
 
   return (
-    <Image
+    // eslint-disable-next-line @next/next/no-img-element
+    <img
       src={src}
       alt={alt}
       width={width}
       height={height}
-      priority={priority}
-      onError={() => setFailed(true)}
+      loading={priority ? "eager" : "lazy"}
       className={`h-full w-full object-cover ${className}`}
+      onError={() => setFailed(true)}
     />
   );
 }

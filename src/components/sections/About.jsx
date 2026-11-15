@@ -5,7 +5,7 @@ import SectionHead from "@/components/ui/SectionHead";
 const approach = [
   {
     label: "Engineered, not assembled",
-    body: "Tests, CI, and documentation ship with the code — MiniShark carries a 45-test suite and pre-commit CI; the test generator is deterministic by design.",
+    body: "Tests, CI, and documentation ship with the code — the test generator is deterministic by design, and AOPS pairs Yen's algorithm with Bellman-Ford validation.",
   },
   {
     label: "Across the stack",
@@ -20,7 +20,7 @@ const approach = [
 export default function About() {
   return (
     <Section id="about" className="border-b border-hairline">
-      <SectionHead index="04 /" eyebrow="About" title="Who I am, and how I work." />
+      <SectionHead index="01 /" eyebrow="About" title="Who I am, and how I work." />
       <div className="grid gap-10 lg:grid-cols-[0.55fr_0.45fr] lg:gap-16">
         <Reveal>
           <div className="space-y-5 text-base sm:text-lg">
@@ -30,16 +30,17 @@ export default function About() {
             </p>
             <p>
               Most of my work starts from problems I actually hit: contest test
-              data that was painful to generate, packet captures that were hard
-              to reason about, clinic workflows that were stuck in phone calls.
-              I build small, sharp tools for those problems and keep them
+              data that was painful to generate, multi-hop flight routes that
+              were slow to optimize, clinic workflows that were stuck in phone
+              calls. I build small, sharp tools for those problems and keep them
               maintainable — tests, docs, and reproducible builds included.
             </p>
             <p>
-              Alongside building, I compete: ICPC regional qualifier, regular
-              Codeforces practice in C++. And I lead — as President of Code
-              Club, I organize the events and sessions that keep coding culture
-              alive on campus.
+              Alongside building, I compete: ICPC Regionalist (selected for
+              Amritapuri and Chennai regions through the 3-hour online prelims),
+              with regular contest practice in C++ on Codeforces and LeetCode.
+              And I lead — as President of Code Club, I organize the events and
+              sessions that keep coding culture thriving on campus.
             </p>
           </div>
         </Reveal>

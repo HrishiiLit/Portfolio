@@ -7,7 +7,7 @@ export default function Skills() {
   return (
     <Section id="skills" className="border-b border-hairline">
       <SectionHead
-        index="05 /"
+        index="02 /"
         eyebrow="Technical skills"
         title="Tools I've actually shipped with."
         description={skillsNote}

@@ -1,91 +1,5 @@
 export const projects = [
   {
-    slug: "abuela",
-    name: "Abuela",
-    category: "Web application · Contribution",
-    summary:
-      "A recipe-sharing platform where every recipe carries its story. I contributed fixes to this team project, which is maintained upstream.",
-    cardSummary:
-      "Recipe-sharing platform built around the stories behind each dish — my contribution: recipe-creation and bug fixes merged upstream (team project, fork).",
-    status: { label: "Contribution · fork", tone: "neutral" },
-    ownership: "Contributor to a fork (original author: Tanvi Naik)",
-    stack: ["Next.js", "TypeScript", "Prisma", "PostgreSQL", "Auth.js"],
-    repo: "https://github.com/HrishiiLit/abuela",
-    demo: "https://abuela-psi.vercel.app",
-    preview: {
-      src: "/projects/abuela.svg",
-      alt: "Abuela landing page with the tagline every recipe has a story",
-    },
-    problem:
-      "Family recipes live in scattered notebooks and message threads. Abuela preserves each recipe together with the narrative behind the dish.",
-    users: "Home cooks who want to share and discover recipes with their stories.",
-    features: [
-      "Public recipe browsing, detail pages, and search.",
-      "Credentials authentication with JWT sessions (Auth.js v5).",
-      "Authenticated dashboard with recipe creation.",
-      "PostgreSQL persistence through Prisma, with seed data for sample recipes.",
-    ],
-    role:
-      "Contributor – 3 of 24 commits on the fork. Fixed the recipe-creation flow (merged upstream via pull request), added an environment configuration example, and resolved minor bugs. Primary authorship belongs to Tanvi Naik.",
-    decisions: [
-      {
-        title: "Contributions merged upstream",
-        body: "Rather than diverging, my recipe-creation fix was submitted as a pull request and merged into the original repository.",
-      },
-    ],
-    statusNote:
-      "Deployed and maintained in the upstream repository; my fork carries the same fixes.",
-  },
-  {
-    slug: "aops",
-    name: "Aviation Optimal Path System",
-    displayName: "AOPS",
-    category: "Algorithms · Backend",
-    summary:
-      "A flight-route finder built as a Design and Analysis of Algorithms course project: a C++ REST server that computes top-K and cheapest routes over an airport graph.",
-    cardSummary:
-      "Flight-route optimization over an airport graph — Yen's K-shortest paths and Bellman-Ford behind a C++ Crow REST server (DAA course project).",
-    status: { label: "Active · course project", tone: "neutral" },
-    ownership: "Team member (repository led by Vedant Khot)",
-    stack: ["C++17", "Crow", "CMake", "Docker", "HTML/CSS/JS"],
-    repo: "https://github.com/Vedant-Khot/DAA_project",
-    demo: "https://daa-project-kappa.vercel.app",
-    preview: {
-      src: "/projects/aops.svg",
-      alt: "AOPS flight booking dashboard showing available flights and comparison views",
-    },
-    problem:
-      "Finding good flight options means balancing cost, time, dates, and layovers across multi-hop routes — not just computing a single shortest path.",
-    users:
-      "Travellers searching multi-city routes; built for a Design and Analysis of Algorithms course deliverable.",
-    features: [
-      "Airport graph with flights as weighted edges (price and duration).",
-      "Top-K route search based on Yen's K-shortest-paths algorithm with visit-count pruning.",
-      "Cheapest-route search via Bellman-Ford relaxation as a cross-check on the optimal claim.",
-      "Date-aware filtering with multi-segment timelines, roundtrip support, and a comparison view.",
-      "REST endpoints including health checks and the source/destination search API.",
-      "JSON-backed custom database (JsonDB) and a static dashboard with search, flight comparison, and admin pages.",
-    ],
-    role:
-      "Team contributor – 22 of 68 commits. Implemented the search API and health/root endpoints, containerized the C++ server with a multi-stage Docker build, fixed Linux case-sensitivity and include-path issues, and handled Railway cloud deployment. Core graph algorithms and much of the server logic were led by repository owner Vedant Khot.",
-    decisions: [
-      {
-        title: "Yen's algorithm for real options",
-        body: "Travellers want a ranked set of routes, so the search returns the K best paths rather than a single answer.",
-      },
-      {
-        title: "Bellman-Ford as a cross-check",
-        body: "A second, more thorough algorithm verifies the cheapest-path claim instead of trusting one method.",
-      },
-      {
-        title: "C++ with JSON persistence",
-        body: "A Crow microframework server keeps route computation fast while a JSON store avoids database setup inside course scope.",
-      },
-    ],
-    statusNote:
-      "Active course project, presented in the repository as the Smart Flight Booking System. Live dashboard deployed; C++ API runs locally or via Docker.",
-  },
-  {
     slug: "test-case-generator",
     name: "Test Case Generator",
     category: "Developer tooling",
@@ -99,7 +13,7 @@ export const projects = [
     repo: "https://github.com/HrishiiLit/Test-case-generator",
     demo: "https://hrishiilit.github.io/Test-case-generator/",
     preview: {
-      src: "/projects/test-case-generator.svg",
+      src: "/projects/test-case-generator.png",
       alt: "Documentation site for the Test Case Generator showing its feature overview and CLI usage",
     },
     problem:
@@ -142,6 +56,55 @@ export const projects = [
       "Actively developed. The documentation roadmap lists the core framework and LLM-assisted specs as complete, with expanded graph strategies in progress.",
   },
   {
+    slug: "aops",
+    name: "Aviation Optimal Path System",
+    displayName: "AOPS",
+    category: "Algorithms · Backend",
+    summary:
+      "A flight-route finder built as a Design and Analysis of Algorithms course project: a C++ REST server that computes top-K and cheapest routes over an airport graph.",
+    cardSummary:
+      "Flight-route optimization over an airport graph — Yen's K-shortest paths and Bellman-Ford behind a C++ Crow REST server (DAA course project).",
+    status: { label: "Active · course project", tone: "neutral" },
+    ownership: "Team member (repository led by Vedant Khot)",
+    stack: ["C++17", "Crow", "CMake", "Docker", "HTML/CSS/JS"],
+    repo: "https://github.com/Vedant-Khot/DAA_project",
+    demo: "https://daa-project-kappa.vercel.app",
+    preview: {
+      src: "/projects/aops.png",
+      alt: "AOPS flight booking dashboard showing available flights and comparison views",
+    },
+    problem:
+      "Finding good flight options means balancing cost, time, dates, and layovers across multi-hop routes — not just computing a single shortest path.",
+    users:
+      "Travellers searching multi-city routes; built for a Design and Analysis of Algorithms course deliverable.",
+    features: [
+      "Airport graph with flights as weighted edges (price and duration).",
+      "Top-K route search based on Yen's K-shortest-paths algorithm with visit-count pruning.",
+      "Cheapest-route search via Bellman-Ford relaxation as a cross-check on the optimal claim.",
+      "Date-aware filtering with multi-segment timelines, roundtrip support, and a comparison view.",
+      "REST endpoints including health checks and the source/destination search API.",
+      "JSON-backed custom database (JsonDB) and a static dashboard with search, flight comparison, and admin pages.",
+    ],
+    role:
+      "Team contributor – 22 of 68 commits. Implemented the search API and health/root endpoints, containerized the C++ server with a multi-stage Docker build, fixed Linux case-sensitivity and include-path issues, and handled Railway cloud deployment. Core graph algorithms and much of the server logic were led by repository owner Vedant Khot.",
+    decisions: [
+      {
+        title: "Yen's algorithm for real options",
+        body: "Travellers want a ranked set of routes, so the search returns the K best paths rather than a single answer.",
+      },
+      {
+        title: "Bellman-Ford as a cross-check",
+        body: "A second, more thorough algorithm verifies the cheapest-path claim instead of trusting one method.",
+      },
+      {
+        title: "C++ with JSON persistence",
+        body: "A Crow microframework server keeps route computation fast while a JSON store avoids database setup inside course scope.",
+      },
+    ],
+    statusNote:
+      "Active course project, presented in the repository as the Smart Flight Booking System. Live dashboard deployed; C++ API runs locally or via Docker.",
+  },
+  {
     slug: "caresync",
     name: "CareSync",
     category: "Healthcare platform",
@@ -155,7 +118,7 @@ export const projects = [
     repo: "https://github.com/HrishiiLit/NVies_CareSync",
     demo: "https://care-sync-ai-bot-5mrk.vercel.app/",
     preview: {
-      src: "/projects/caresync.svg",
+      src: "/projects/caresync.png",
       alt: "CareSync landing page describing the healthcare workflow platform",
     },
     problem:
@@ -184,6 +147,43 @@ export const projects = [
     ],
     statusNote:
       "Deployed on Vercel (MIT licensed). Development has been quiet since May 2026.",
+  },
+  {
+    slug: "abuela",
+    name: "Abuela",
+    category: "Web application · Contribution",
+    summary:
+      "A recipe-sharing platform where every recipe carries its story. I contributed fixes to this team project, which is maintained upstream.",
+    cardSummary:
+      "Recipe-sharing platform built around the stories behind each dish — my contribution: recipe-creation and bug fixes merged upstream (team project, fork).",
+    status: { label: "Contribution · fork", tone: "neutral" },
+    ownership: "Contributor to a fork (original author: Tanvi Naik)",
+    stack: ["Next.js", "TypeScript", "Prisma", "PostgreSQL", "Auth.js"],
+    repo: "https://github.com/HrishiiLit/abuela",
+    demo: "https://abuela-psi.vercel.app",
+    preview: {
+      src: "/projects/abuela.png",
+      alt: "Abuela landing page with the tagline every recipe has a story",
+    },
+    problem:
+      "Family recipes live in scattered notebooks and message threads. Abuela preserves each recipe together with the narrative behind the dish.",
+    users: "Home cooks who want to share and discover recipes with their stories.",
+    features: [
+      "Public recipe browsing, detail pages, and search.",
+      "Credentials authentication with JWT sessions (Auth.js v5).",
+      "Authenticated dashboard with recipe creation.",
+      "PostgreSQL persistence through Prisma, with seed data for sample recipes.",
+    ],
+    role:
+      "Contributor – 3 of 24 commits on the fork. Fixed the recipe-creation flow (merged upstream via pull request), added an environment configuration example, and resolved minor bugs. Primary authorship belongs to Tanvi Naik.",
+    decisions: [
+      {
+        title: "Contributions merged upstream",
+        body: "Rather than diverging, my recipe-creation fix was submitted as a pull request and merged into the original repository.",
+      },
+    ],
+    statusNote:
+      "Deployed and maintained in the upstream repository; my fork carries the same fixes.",
   },
 ];
 

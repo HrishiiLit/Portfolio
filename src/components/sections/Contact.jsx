@@ -6,6 +6,13 @@ import { profile } from "@/data/profile";
 
 const channels = [
   {
+    id: "email",
+    name: "Email",
+    handle: profile.email,
+    url: profile.gmail || `https://mail.google.com/mail/?view=cm&fs=1&to=${profile.email}`,
+    note: "Compose via Gmail",
+  },
+  {
     id: "github",
     name: "GitHub",
     handle: "HrishiiLit",
@@ -17,7 +24,21 @@ const channels = [
     name: "LinkedIn",
     handle: "hrishikesh-patil",
     url: profile.linkedin,
-    note: "Professional profile",
+    note: "Professional network",
+  },
+  {
+    id: "x",
+    name: "X (Twitter)",
+    handle: "@JarVis_5002",
+    url: profile.x,
+    note: "Updates and thoughts",
+  },
+  {
+    id: "leetcode",
+    name: "LeetCode",
+    handle: "edwinjarvis2005",
+    url: profile.leetcode,
+    note: "Problem solving profile",
   },
 ].filter((channel) => channel.url);
 
@@ -25,10 +46,10 @@ export default function Contact() {
   return (
     <Section id="contact">
       <SectionHead
-        index="07 /"
+        index="06 /"
         eyebrow="Contact"
         title="Get in touch."
-        description="The most reliable ways to reach me are GitHub and LinkedIn."
+        description="The most reliable ways to reach me are email, GitHub, X, and LinkedIn."
       />
       <div className="border-t border-hairline">
         {channels.map((channel, index) => (
@@ -47,7 +68,7 @@ export default function Contact() {
                 </span>
               </span>
               <span className="font-mono text-[0.78rem] uppercase tracking-[0.14em] text-muted">
-                {channel.note}
+                {channel.handle} · {channel.note}
               </span>
             </ExternalLink>
           </Reveal>

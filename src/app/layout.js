@@ -42,22 +42,43 @@ export const metadata = {
   description:
     "Portfolio of Hrishikesh Patil (Hrishi), a third-year Computer Science and Engineering (AI) student at KLE Technological University — developer, ICPC regional qualifier, and President of Code Club.",
   applicationName: site.name,
+  authors: [{ name: site.name, url: siteUrl }],
+  creator: site.name,
   openGraph: {
     type: "website",
+    locale: "en_US",
     url: siteUrl,
     siteName: site.name,
     title: "Hrishikesh Patil — Developer & Competitive Programmer",
     description:
       "Third-year CS (AI) student at KLE Technological University. Developer, ICPC regional qualifier, President of Code Club.",
-    image: "/og.svg",
+    images: [
+      {
+        url: "/og.svg",
+        width: 1200,
+        height: 630,
+        alt: "Hrishikesh Patil — Developer & Competitive Programmer",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "Hrishikesh Patil — Developer & Competitive Programmer",
     description:
       "Third-year CS (AI) student at KLE Technological University. Developer, ICPC regional qualifier, President of Code Club.",
+    images: ["/og.svg"],
   },
-  robots: { index: true, follow: true },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
 };
 
 export default function RootLayout({ children }) {
@@ -65,8 +86,9 @@ export default function RootLayout({ children }) {
     <html
       lang="en"
       className={`${display.variable} ${sans.variable} ${mono.variable} h-full`}
+      suppressHydrationWarning
     >
-      <body className="flex min-h-full flex-col">
+      <body className="flex min-h-full flex-col" suppressHydrationWarning>
         <SkipLink />
         <SiteHeader />
         <main id="main" className="flex-1">

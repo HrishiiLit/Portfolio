@@ -1,40 +1,50 @@
 export const skillGroups = [
   {
     category: "Languages",
-    items: ["C++", "Python", "TypeScript", "JavaScript", "SQL"],
+    items: ["C++17/20", "Python", "TypeScript", "JavaScript", "SQL"],
   },
   {
     category: "Frontend",
-    items: ["React", "Next.js (App Router)", "Tailwind CSS", "React Flow"],
+    items: [
+      "React",
+      "Next.js (App Router)",
+      "Tailwind CSS",
+      "React Flow",
+      "UI Motion & Physics",
+      "Responsive Layouts",
+    ],
   },
   {
-    category: "Backend & APIs",
-    items: ["FastAPI", "Next.js Server Actions", "REST design", "Crow (C++)"],
-  },
-  {
-    category: "Data",
-    items: ["PostgreSQL", "SQLite", "Prisma", "Supabase"],
+    category: "Backend & Systems",
+    items: [
+      "FastAPI",
+      "Next.js Server Actions",
+      "Crow (C++ REST)",
+      "Prisma",
+      "PostgreSQL",
+      "Supabase",
+    ],
   },
   {
     category: "Tooling",
     items: [
+      "Git & GitHub Actions",
       "Docker",
-      "Git & GitHub",
-      "GitHub Actions",
-      "pytest",
-      "CMake",
       "Vercel",
+      "CMake",
+      "pytest",
     ],
   },
   {
-    category: "Competitive programming",
+    category: "Algorithms & Contests",
     items: [
-      "Data structures & algorithms",
-      "Contest problem solving (C++)",
-      "ICPC contest format",
+      "Data Structures & Algorithms",
+      "Graph Theory & Pathfinding",
+      "Dynamic Programming",
+      "ICPC Contest Format",
     ],
   },
 ];
 
 export const skillsNote =
-  "Drawn from work across my repositories — evidence of use, not self-assigned proficiency levels.";
+  "Drawn from work across my repositories and competitive programming practice.";

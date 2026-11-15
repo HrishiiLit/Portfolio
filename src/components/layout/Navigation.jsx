@@ -78,11 +78,21 @@ export default function Navigation() {
             </a>
           </li>
         ))}
+        <li className="ml-1">
+          <button
+            type="button"
+            onClick={() => window.dispatchEvent(new CustomEvent("open-command-palette"))}
+            className="inline-flex items-center gap-1.5 rounded border border-hairline-strong bg-surface/60 px-2.5 py-1 font-mono text-[0.66rem] uppercase tracking-[0.14em] text-muted transition-[border-color,color,transform] duration-150 hover:border-accent-text hover:text-accent-text active:scale-[0.96]"
+            title="Search commands (⌘K or Ctrl+K)"
+          >
+            <span>⌘K</span>
+          </button>
+        </li>
         <li className="ml-2 border-l border-hairline pl-3">
           <ExternalLink
             href={profile.github}
             label="GitHub profile"
-            className="inline-block px-3 py-2 font-mono text-[0.72rem] font-medium uppercase tracking-[0.14em] text-muted transition-colors duration-150 hover:text-ink"
+            className="inline-block px-3 py-2 font-mono text-[0.72rem] font-medium uppercase tracking-[0.14em] text-muted transition-[color,transform] duration-150 ease-[cubic-bezier(0.16,1,0.3,1)] hover:text-ink active:scale-[0.97]"
           >
             GitHub
           </ExternalLink>
@@ -95,7 +105,7 @@ export default function Navigation() {
         aria-expanded={open}
         aria-controls="mobile-nav"
         onClick={() => setOpen((value) => !value)}
-        className="inline-flex items-center gap-2 border border-hairline-strong px-3 py-2 font-mono text-[0.72rem] font-medium uppercase tracking-[0.14em] text-ink transition-colors duration-150 hover:border-accent-text hover:text-accent-text md:hidden"
+        className="inline-flex items-center gap-2 border border-hairline-strong px-3 py-2 font-mono text-[0.72rem] font-medium uppercase tracking-[0.14em] text-ink transition-[border-color,color,transform] duration-150 ease-[cubic-bezier(0.16,1,0.3,1)] hover:border-accent-text hover:text-accent-text active:scale-[0.97] active:duration-75 md:hidden"
       >
         {open ? (
           <X aria-hidden="true" className="h-4 w-4" />
@@ -108,7 +118,7 @@ export default function Navigation() {
       {open ? (
         <div
           id="mobile-nav"
-          className="absolute inset-x-0 top-full border-b border-hairline bg-paper md:hidden"
+          className="absolute inset-x-0 top-full border-b border-hairline bg-paper/98 backdrop-blur-md shadow-2xl transition-[opacity,transform] duration-200 ease-[cubic-bezier(0.16,1,0.3,1)] md:hidden"
         >
           <ul className="mx-auto max-w-[1120px] px-5 py-3 sm:px-8">
             {links.map((item, index) => (
@@ -117,7 +127,7 @@ export default function Navigation() {
                   href={item.href}
                   onClick={() => setOpen(false)}
                   aria-current={item.isActive ? "true" : undefined}
-                  className="flex items-baseline gap-3 py-3 font-mono text-sm uppercase tracking-[0.12em] text-ink"
+                  className="flex items-baseline gap-3 py-3 font-mono text-sm uppercase tracking-[0.12em] text-ink transition-[color,transform] duration-150 active:scale-[0.99]"
                 >
                   <span className="text-accent-text">
                     {String(index + 1).padStart(2, "0")}
@@ -126,10 +136,25 @@ export default function Navigation() {
                 </a>
               </li>
             ))}
+            <li className="border-b border-hairline py-3">
+              <button
+                type="button"
+                onClick={() => {
+                  setOpen(false);
+                  window.dispatchEvent(new CustomEvent("open-command-palette"));
+                }}
+                className="flex w-full items-center justify-between font-mono text-sm uppercase tracking-[0.12em] text-muted transition-colors duration-150 hover:text-ink"
+              >
+                <span>Search Commands</span>
+                <span className="rounded border border-hairline-strong px-2 py-0.5 text-xs text-accent-text">
+                  ⌘K
+                </span>
+              </button>
+            </li>
             <li className="py-3">
               <ExternalLink
                 href={profile.github}
-                className="font-mono text-sm uppercase tracking-[0.12em] text-ink"
+                className="font-mono text-sm uppercase tracking-[0.12em] text-ink transition-[color,transform] duration-150 active:scale-[0.99]"
               >
                 GitHub
               </ExternalLink>

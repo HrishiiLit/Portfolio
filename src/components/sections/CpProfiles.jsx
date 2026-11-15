@@ -8,7 +8,7 @@ export default function CpProfiles() {
   return (
     <Section id="cp" tone="ink">
       <SectionHead
-        index="06 /"
+        index="05 /"
         eyebrow="Competitive programming"
         title="Where the contest work lives."
         tone="ink"
