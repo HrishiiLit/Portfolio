@@ -7,6 +7,7 @@ import "./globals.css";
 import SiteHeader from "@/components/layout/SiteHeader";
 import SiteFooter from "@/components/layout/SiteFooter";
 import SkipLink from "@/components/ui/SkipLink";
+import NekoPet from "@/components/ui/NekoPet";
 import { site } from "@/data/site";
 
 const display = Space_Grotesk({
@@ -95,6 +96,7 @@ export default function RootLayout({ children }) {
           {children}
         </main>
         <SiteFooter />
+        <NekoPet />
       </body>
     </html>
   );
