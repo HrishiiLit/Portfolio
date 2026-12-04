@@ -8,5 +8,5 @@ export const profile = {
   codeforces: "https://codeforces.com/profile/HrishiiLit",
   email: "hrishikeshpatil5002@gmail.com",
   gmail: "https://mail.google.com/mail/?view=cm&fs=1&to=hrishikeshpatil5002@gmail.com",
-  resume: null,
+  resume: "/resume.pdf",
 };

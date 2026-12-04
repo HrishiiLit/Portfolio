@@ -14,10 +14,21 @@ import {
   Sparkles,
   Check,
   Cpu,
+  FileText,
 } from "lucide-react";
 import { profile } from "@/data/profile";
 
 const commands = [
+  {
+    category: "Navigation",
+    id: "nav-resume",
+    label: "Open Resume (PDF)",
+    description: "Opens resume.pdf in a new tab",
+    icon: FileText,
+    action: () => {
+      window.open(profile.resume || "/resume.pdf", "_blank", "noopener,noreferrer");
+    },
+  },
   {
     category: "Navigation",
     id: "nav-about",

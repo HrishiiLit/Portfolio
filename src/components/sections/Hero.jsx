@@ -79,6 +79,13 @@ export default function Hero() {
 
           <div className="mt-9 flex flex-wrap items-center gap-3">
             <Button href="#projects">Explore projects</Button>
+            <Button
+              href={profile.resume || "/resume.pdf"}
+              target="_blank"
+              variant="secondary"
+            >
+              Resume
+            </Button>
             <Button href={profile.github} variant="secondary">
               GitHub
             </Button>

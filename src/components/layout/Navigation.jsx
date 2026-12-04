@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Menu, X } from "lucide-react";
+import { FileText, Menu, X } from "lucide-react";
 import { site } from "@/data/site";
 import { profile } from "@/data/profile";
 import ExternalLink from "@/components/ui/ExternalLink";
@@ -78,6 +78,17 @@ export default function Navigation() {
             </a>
           </li>
         ))}
+        <li className="ml-2">
+          <a
+            href={profile.resume || "/resume.pdf"}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1.5 rounded-full border border-hairline-strong bg-surface/60 px-3.5 py-1.5 font-mono text-[0.72rem] font-medium uppercase tracking-[0.14em] text-ink transition-[border-color,color,background-color,transform] duration-150 ease-[cubic-bezier(0.16,1,0.3,1)] hover:border-accent-text hover:text-accent-text active:scale-[0.97] active:duration-75"
+          >
+            <FileText aria-hidden="true" className="h-3.5 w-3.5 text-accent" />
+            <span>Resume</span>
+          </a>
+        </li>
         <li className="ml-1">
           <button
             type="button"
@@ -150,6 +161,18 @@ export default function Navigation() {
                   ⌘K
                 </span>
               </button>
+            </li>
+            <li className="border-b border-hairline py-3">
+              <a
+                href={profile.resume || "/resume.pdf"}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() => setOpen(false)}
+                className="flex items-center gap-2 font-mono text-sm uppercase tracking-[0.12em] text-accent-text transition-[color,transform] duration-150 active:scale-[0.99]"
+              >
+                <FileText aria-hidden="true" className="h-4 w-4" />
+                <span>Resume</span>
+              </a>
             </li>
             <li className="py-3">
               <ExternalLink

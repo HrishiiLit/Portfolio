@@ -36,7 +36,7 @@ export default function Button({
     .filter(Boolean)
     .join(" ");
 
-  if (isExternalHref(href)) {
+  if (isExternalHref(href) || rest.target === "_blank") {
     return (
       <ExternalLink href={href} className={classes} showIcon={false} {...rest}>
         {children}
