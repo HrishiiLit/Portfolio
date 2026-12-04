@@ -80,7 +80,7 @@ export default function Navigation() {
         ))}
         <li className="ml-2">
           <a
-            href={profile.resume || "/resume.pdf"}
+            href={profile.resume || "/assets/resume.pdf"}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-1.5 rounded-full border border-hairline-strong bg-surface/60 px-3.5 py-1.5 font-mono text-[0.72rem] font-medium uppercase tracking-[0.14em] text-ink transition-[border-color,color,background-color,transform] duration-150 ease-[cubic-bezier(0.16,1,0.3,1)] hover:border-accent-text hover:text-accent-text active:scale-[0.97] active:duration-75"
@@ -164,7 +164,7 @@ export default function Navigation() {
             </li>
             <li className="border-b border-hairline py-3">
               <a
-                href={profile.resume || "/resume.pdf"}
+                href={profile.resume || "/assets/resume.pdf"}
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => setOpen(false)}

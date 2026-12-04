@@ -26,7 +26,7 @@ const commands = [
     description: "Opens resume.pdf in a new tab",
     icon: FileText,
     action: () => {
-      window.open(profile.resume || "/resume.pdf", "_blank", "noopener,noreferrer");
+      window.open(profile.resume || "/assets/resume.pdf", "_blank", "noopener,noreferrer");
     },
   },
   {
